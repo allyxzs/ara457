@@ -1,0 +1,8 @@
+*.py linguist-language=Python linguist-detectable=true
+bin/ara457 linguist-language=Python linguist-detectable=true
+*.md linguist-detectable=false
+*.svg linguist-detectable=false
+*.gif linguist-detectable=false
+*.png linguist-detectable=false
+*.env linguist-detectable=false
+Makefile linguist-detectable=false
